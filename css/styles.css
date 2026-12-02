@@ -29,8 +29,8 @@ button:disabled{opacity:.45;cursor:default}
 .link{background:none;border:0;padding:4px 0;color:var(--ac);text-decoration:underline}
 .row{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}
 label{display:block;font-weight:700;font-size:.9rem;margin:14px 0 6px}
-input{width:100%;box-sizing:border-box;font:inherit;color:var(--tx);background:var(--bg);border:1.5px solid var(--bd);border-radius:10px;padding:11px 13px}
-input:focus-visible{outline:2px solid var(--ac);border-color:var(--ac)}
+input:not([type=checkbox]):not([type=radio]),select{width:100%;box-sizing:border-box;font:inherit;color:var(--tx);background:var(--bg);border:1.5px solid var(--bd);border-radius:10px;padding:11px 13px}
+input:focus-visible,select:focus-visible{outline:2px solid var(--ac);border-color:var(--ac)}
 .err,.okm{font-weight:600;margin:12px 0 0;min-height:1.4em}
 .err{color:var(--no)}.okm{color:var(--ok)}
 
@@ -66,3 +66,20 @@ th{font-weight:600;color:var(--mu)}
 .rv p{margin:4px 0}
 .rv details{margin-top:6px;color:var(--mu)}
 .rv summary{cursor:pointer;color:var(--ac);font-weight:600}
+
+/* pausa e barra do cronômetro */
+.tb{display:flex;gap:10px;align-items:center}
+
+/* modo estudo: dica, acerto, erro e explicação */
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:600;margin:14px 0 4px}
+.chk input{width:auto;margin-top:4px}
+.modes{margin:8px 0 4px}
+.op.good{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,var(--card))}
+.op.good i{background:var(--ok);color:#fff}
+.op.bad{border-color:var(--no);background:color-mix(in srgb,var(--no) 12%,var(--card))}
+.op.bad i{background:var(--no);color:#fff}
+.hint,.fb{border-radius:12px;padding:12px 14px;margin:12px 0;border:1.5px solid var(--bd);background:var(--acs)}
+.fb p{margin:6px 0 0}
+.fb.okb{border-color:var(--ok)}.fb.okb b{color:var(--ok)}
+.fb.nob{border-color:var(--no)}.fb.nob b{color:var(--no)}
+.ex{margin:6px 0;color:var(--mu)}
